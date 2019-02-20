@@ -2,7 +2,8 @@ Welcome to the waflyctl wiki!
 
 ## Installing from sources
 
-Install Go and run the following commands:
+1. Install Go. See https://golang.org/doc/install for details.
+2. Run the following commands:
 
 ```
 git clone https://github.com/fastly/waflyctl
