@@ -1,6 +1,22 @@
 Welcome to the waflyctl wiki!
 
-## Installing from sources
+## Installation
+
+### macOS
+
+Run:
+
+```
+brew install fastly/tap/waflyctl
+```
+
+Alternatively, to use unreleased code from the master branch:
+
+```
+brew install --HEAD fastly/tap/waflyctl
+```
+
+### From sources
 
 1. Install Go. See https://golang.org/doc/install for details.
 2. Run the following commands:
