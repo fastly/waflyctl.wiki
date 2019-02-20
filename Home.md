@@ -16,6 +16,9 @@ Alternatively, to use unreleased code from the master branch:
 brew install --HEAD fastly/tap/waflyctl
 ```
 
+### Linux, Windows
+
+
 ### From sources
 
 1. Install Go. See https://golang.org/doc/install for details.
