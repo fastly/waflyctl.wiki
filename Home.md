@@ -2,7 +2,11 @@ Welcome to the waflyctl wiki!
 
 ## Installation
 
-### macOS
+### Binaries
+
+Binaries for Linux, macOS and Windows are available at https://github.com/fastly/waflyctl/releases.
+
+### Homebrew
 
 Run:
 
@@ -15,9 +19,6 @@ Alternatively, to use unreleased code from the master branch:
 ```
 brew install --HEAD fastly/tap/waflyctl
 ```
-
-### Linux, Windows
-
 
 ### From sources
 
